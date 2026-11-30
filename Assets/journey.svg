@@ -15,7 +15,22 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
 .fill{transform-origin:140px 169px;animation:fill 3.2s linear 0.6s both}
 @keyframes fill{from{transform:scaleY(0)}}
 .lit{animation:lit .6s cubic-bezier(.34,1.56,.64,1) both}
-@keyframes lit{from{opacity:0;transform:scale(.7)}}</style>
+@keyframes lit{from{opacity:0;transform:scale(.7)}}
+@keyframes refill{0%{opacity:1;transform:scaleY(1)}4.167%{opacity:0;transform:scaleY(1)}6.583%{opacity:0;transform:scaleY(0)}6.667%{opacity:1;transform:scaleY(0)}33.333%{opacity:1;transform:scaleY(1)}100%{opacity:1;transform:scaleY(1)}}
+@keyframes date0{0%{opacity:1}4.167%{opacity:0}6.667%{opacity:0;animation-timing-function:ease}14.167%{opacity:1}100%{opacity:1}}
+@keyframes dot0{0%{opacity:1;transform:scale(1)}4.167%{opacity:0;transform:scale(1)}6.667%{opacity:0;transform:scale(.7);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}11.667%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}
+@keyframes date1{0%{opacity:1}4.167%{opacity:0}11.111%{opacity:0;animation-timing-function:ease}18.611%{opacity:1}100%{opacity:1}}
+@keyframes dot1{0%{opacity:1;transform:scale(1)}4.167%{opacity:0;transform:scale(1)}11.111%{opacity:0;transform:scale(.7);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}16.111%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}
+@keyframes date2{0%{opacity:1}4.167%{opacity:0}15.556%{opacity:0;animation-timing-function:ease}23.056%{opacity:1}100%{opacity:1}}
+@keyframes dot2{0%{opacity:1;transform:scale(1)}4.167%{opacity:0;transform:scale(1)}15.556%{opacity:0;transform:scale(.7);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}20.556%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}
+@keyframes date3{0%{opacity:1}4.167%{opacity:0}20%{opacity:0;animation-timing-function:ease}27.5%{opacity:1}100%{opacity:1}}
+@keyframes dot3{0%{opacity:1;transform:scale(1)}4.167%{opacity:0;transform:scale(1)}20%{opacity:0;transform:scale(.7);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}25%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}
+@keyframes date4{0%{opacity:1}4.167%{opacity:0}24.444%{opacity:0;animation-timing-function:ease}31.944%{opacity:1}100%{opacity:1}}
+@keyframes dot4{0%{opacity:1;transform:scale(1)}4.167%{opacity:0;transform:scale(1)}24.444%{opacity:0;transform:scale(.7);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}29.444%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}
+@keyframes date5{0%{opacity:1}4.167%{opacity:0}28.889%{opacity:0;animation-timing-function:ease}36.389%{opacity:1}100%{opacity:1}}
+@keyframes dot5{0%{opacity:1;transform:scale(1)}4.167%{opacity:0;transform:scale(1)}28.889%{opacity:0;transform:scale(.7);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}33.889%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}
+@keyframes date6{0%{opacity:1}4.167%{opacity:0}33.333%{opacity:0;animation-timing-function:ease}40.833%{opacity:1}100%{opacity:1}}
+@keyframes dot6{0%{opacity:1;transform:scale(1)}4.167%{opacity:0;transform:scale(1)}33.333%{opacity:0;transform:scale(.7);animation-timing-function:cubic-bezier(.34,1.56,.64,1)}38.333%{opacity:1;transform:scale(1)}100%{opacity:1;transform:scale(1)}}</style>
 <defs><clipPath id="card"><rect width="840" height="646" rx="28"/></clipPath>
     <linearGradient id="titleGrad" gradientUnits="userSpaceOnUse" x1="268.4" y1="0" x2="466.9" y2="0"><stop offset="0%" stop-color="#eca658"/><stop offset="15%" stop-color="#f391a6"/><stop offset="25%" stop-color="#e188c3"/><stop offset="35%" stop-color="#a58de3"/><stop offset="50%" stop-color="#56abec"/><stop offset="65%" stop-color="#737eb7"/><stop offset="75%" stop-color="#c8638c"/><stop offset="85%" stop-color="#dd5d57"/><stop offset="95%" stop-color="#df6c51"/></linearGradient>
     <linearGradient id="railGrad" gradientUnits="userSpaceOnUse" x1="0" y1="169" x2="0" y2="577"><stop offset="0%" stop-color="#eca658"/><stop offset="25%" stop-color="#f391a6"/><stop offset="50%" stop-color="#a58de3"/><stop offset="75%" stop-color="#56abec"/><stop offset="100%" stop-color="#737eb7"/></linearGradient>
@@ -29,15 +44,17 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
     <text x="40" y="98" font-size="40" font-weight="700" textLength="220.3" lengthAdjust="spacing" fill="#1d1d1f">The journey</text><text x="268.4" y="98" font-size="40" font-weight="700" textLength="116.8" lengthAdjust="spacing" fill="url(#titleGrad)">so far.</text>
   </g>
   <rect x="139" y="169" width="2" height="408" rx="1" fill="#000" fill-opacity=".08"/>
-  <rect class="fill" x="139" y="169" width="2" height="408" rx="1" fill="url(#railGrad)"/>
+  <g style="transform-origin:140px 169px;animation:refill 12s linear 11.80s infinite"><rect class="fill" x="139" y="169" width="2" height="408" rx="1" fill="url(#railGrad)"/></g>
   
-      <text x="72.5" y="175" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#86868b">2018</text><text x="72.5" y="175" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:0.60s">2018</text>
+      <text x="72.5" y="175" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#86868b">2018</text><g style="animation:date0 12s linear 11.80s infinite"><text x="72.5" y="175" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:0.60s">2018</text></g>
       <circle cx="140" cy="169" r="13" fill="#ffffff" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
       <g transform="translate(133.5 162.5) scale(.54)" fill="none" stroke="#86868b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.37 8.37a1 1 0 1 1-3-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.91-1.91A2 2 0 0 1 19 8.17V7l-2.26-2.26a6 6 0 0 0-4.2-1.76L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.17a2 2 0 0 1 1.42.59L18.5 14.5"/></g>
+      <g style="transform-origin:140px 169px;animation:dot0 12s linear 11.80s infinite">
       <g class="lit" style="animation-delay:0.60s;transform-origin:140px 169px">
         <circle cx="140" cy="169" r="19" fill="#a58de3" fill-opacity=".16"/>
         <circle cx="140" cy="169" r="13" fill="url(#dotGrad)"/>
         <g transform="translate(133.5 162.5) scale(.54)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 12-8.37 8.37a1 1 0 1 1-3-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.91-1.91A2 2 0 0 1 19 8.17V7l-2.26-2.26a6 6 0 0 0-4.2-1.76L9 2.96l.92.82A6.18 6.18 0 0 1 12 8.4V10l2 2h1.17a2 2 0 0 1 1.42.59L18.5 14.5"/></g>
+      </g>
       </g>
       <g class="rise" style="animation-delay:0.35s">
         <rect x="168" y="140" width="632" height="58" rx="18" fill="#fff" fill-opacity=".85" stroke="#fff" filter="url(#card)"/>
@@ -46,13 +63,15 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
         <text x="261.4" y="165" font-size="16" font-weight="700" textLength="92" lengthAdjust="spacing" fill="#1d1d1f">Rickymakes</text><text x="359.4" y="165" font-size="14" font-weight="600" textLength="52.1" lengthAdjust="spacing" fill="#6e6e73">· Owner</text><text x="184" y="185" font-size="13.5" font-weight="400" textLength="363.6" lengthAdjust="spacing" fill="#6e6e73">Custom furniture &amp; cabinetry, plus freelance web design.</text>
         
       </g>
-      <text x="72.5" y="243" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#86868b">2019</text><text x="72.5" y="243" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:1.13s">2019</text>
+      <text x="72.5" y="243" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#86868b">2019</text><g style="animation:date1 12s linear 11.80s infinite"><text x="72.5" y="243" font-size="17" font-weight="700" textLength="39.5" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:1.13s">2019</text></g>
       <circle cx="140" cy="237" r="13" fill="#ffffff" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
       <g transform="translate(133.5 230.5) scale(.54)" fill="none" stroke="#86868b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g>
+      <g style="transform-origin:140px 237px;animation:dot1 12s linear 11.80s infinite">
       <g class="lit" style="animation-delay:1.13s;transform-origin:140px 237px">
         <circle cx="140" cy="237" r="19" fill="#a58de3" fill-opacity=".16"/>
         <circle cx="140" cy="237" r="13" fill="url(#dotGrad)"/>
         <g transform="translate(133.5 230.5) scale(.54)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g>
+      </g>
       </g>
       <g class="rise" style="animation-delay:0.88s">
         <rect x="168" y="208" width="632" height="58" rx="18" fill="#fff" fill-opacity=".85" stroke="#fff" filter="url(#card)"/>
@@ -61,13 +80,15 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
         <text x="243.6" y="233" font-size="16" font-weight="700" textLength="130.7" lengthAdjust="spacing" fill="#1d1d1f">Product Engineer</text><text x="380.3" y="233" font-size="14" font-weight="600" textLength="124.9" lengthAdjust="spacing" fill="#6e6e73">· Founder’s Choice</text><text x="184" y="253" font-size="13.5" font-weight="400" textLength="347.4" lengthAdjust="spacing" fill="#6e6e73">CAD/CAM, internal software, databases and reporting.</text>
         
       </g>
-      <text x="72.8" y="311" font-size="17" font-weight="700" textLength="39.2" lengthAdjust="spacing" fill="#86868b">2021</text><text x="72.8" y="311" font-size="17" font-weight="700" textLength="39.2" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:1.67s">2021</text>
+      <text x="72.8" y="311" font-size="17" font-weight="700" textLength="39.2" lengthAdjust="spacing" fill="#86868b">2021</text><g style="animation:date2 12s linear 11.80s infinite"><text x="72.8" y="311" font-size="17" font-weight="700" textLength="39.2" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:1.67s">2021</text></g>
       <circle cx="140" cy="305" r="13" fill="#ffffff" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
       <g transform="translate(133.5 298.5) scale(.54)" fill="none" stroke="#86868b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g>
+      <g style="transform-origin:140px 305px;animation:dot2 12s linear 11.80s infinite">
       <g class="lit" style="animation-delay:1.67s;transform-origin:140px 305px">
         <circle cx="140" cy="305" r="19" fill="#a58de3" fill-opacity=".16"/>
         <circle cx="140" cy="305" r="13" fill="url(#dotGrad)"/>
         <g transform="translate(133.5 298.5) scale(.54)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g>
+      </g>
       </g>
       <g class="rise" style="animation-delay:1.42s">
         <rect x="168" y="276" width="632" height="58" rx="18" fill="#fff" fill-opacity=".85" stroke="#fff" filter="url(#card)"/>
@@ -76,13 +97,15 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
         <text x="243.6" y="301" font-size="16" font-weight="700" textLength="152.9" lengthAdjust="spacing" fill="#1d1d1f">Head of Engineering</text><text x="402.6" y="301" font-size="14" font-weight="600" textLength="124.9" lengthAdjust="spacing" fill="#6e6e73">· Founder’s Choice</text><text x="184" y="321" font-size="13.5" font-weight="400" textLength="387.4" lengthAdjust="spacing" fill="#6e6e73">Led 3 engineers; built and rolled out BPM and MES software.</text>
         
       </g>
-      <text x="43.9" y="379" font-size="17" font-weight="700" textLength="68.1" lengthAdjust="spacing" fill="#86868b">2021–22</text><text x="43.9" y="379" font-size="17" font-weight="700" textLength="68.1" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:2.20s">2021–22</text>
+      <text x="43.9" y="379" font-size="17" font-weight="700" textLength="68.1" lengthAdjust="spacing" fill="#86868b">2021–22</text><g style="animation:date3 12s linear 11.80s infinite"><text x="43.9" y="379" font-size="17" font-weight="700" textLength="68.1" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:2.20s">2021–22</text></g>
       <circle cx="140" cy="373" r="13" fill="#ffffff" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
       <g transform="translate(133.5 366.5) scale(.54)" fill="none" stroke="#86868b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.48 12.89 1.51 8.53a.5.5 0 0 1-.81.47l-3.58-2.69a1 1 0 0 0-1.2 0l-3.59 2.69a.5.5 0 0 1-.81-.47l1.51-8.53"/><circle cx="12" cy="8" r="6"/></g>
+      <g style="transform-origin:140px 373px;animation:dot3 12s linear 11.80s infinite">
       <g class="lit" style="animation-delay:2.20s;transform-origin:140px 373px">
         <circle cx="140" cy="373" r="19" fill="#a58de3" fill-opacity=".16"/>
         <circle cx="140" cy="373" r="13" fill="url(#dotGrad)"/>
         <g transform="translate(133.5 366.5) scale(.54)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.48 12.89 1.51 8.53a.5.5 0 0 1-.81.47l-3.58-2.69a1 1 0 0 0-1.2 0l-3.59 2.69a.5.5 0 0 1-.81-.47l1.51-8.53"/><circle cx="12" cy="8" r="6"/></g>
+      </g>
       </g>
       <g class="rise" style="animation-delay:1.95s">
         <rect x="168" y="344" width="632" height="58" rx="18" fill="#fff" fill-opacity=".85" stroke="#fff" filter="url(#card)"/>
@@ -91,13 +114,15 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
         <text x="281.8" y="369" font-size="16" font-weight="700" textLength="161.7" lengthAdjust="spacing" fill="#1d1d1f">CIW · Project+ · ITIL 4</text><text x="449.6" y="369" font-size="14" font-weight="600" textLength="65.5" lengthAdjust="spacing" fill="#6e6e73">· Certified</text><text x="184" y="389" font-size="13.5" font-weight="400" textLength="440.9" lengthAdjust="spacing" fill="#6e6e73">Web development, project management and IT service management.</text>
         
       </g>
-      <text x="69.2" y="447" font-size="17" font-weight="700" textLength="42.8" lengthAdjust="spacing" fill="#86868b">2023</text><text x="69.2" y="447" font-size="17" font-weight="700" textLength="42.8" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:2.73s">2023</text>
+      <text x="69.2" y="447" font-size="17" font-weight="700" textLength="42.8" lengthAdjust="spacing" fill="#86868b">2023</text><g style="animation:date4 12s linear 11.80s infinite"><text x="69.2" y="447" font-size="17" font-weight="700" textLength="42.8" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:2.73s">2023</text></g>
       <circle cx="140" cy="441" r="13" fill="#ffffff" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
       <g transform="translate(133.5 434.5) scale(.54)" fill="none" stroke="#86868b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></g>
+      <g style="transform-origin:140px 441px;animation:dot4 12s linear 11.80s infinite">
       <g class="lit" style="animation-delay:2.73s;transform-origin:140px 441px">
         <circle cx="140" cy="441" r="19" fill="#a58de3" fill-opacity=".16"/>
         <circle cx="140" cy="441" r="13" fill="url(#dotGrad)"/>
         <g transform="translate(133.5 434.5) scale(.54)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></g>
+      </g>
       </g>
       <g class="rise" style="animation-delay:2.48s">
         <rect x="168" y="412" width="632" height="58" rx="18" fill="#fff" fill-opacity=".85" stroke="#fff" filter="url(#card)"/>
@@ -106,13 +131,15 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
         <text x="275.1" y="437" font-size="16" font-weight="700" textLength="173.8" lengthAdjust="spacing" fill="#1d1d1f">B.S. Computer Science</text><text x="454.9" y="437" font-size="14" font-weight="600" textLength="209.1" lengthAdjust="spacing" fill="#6e6e73">· Western Governors University</text><text x="184" y="457" font-size="13.5" font-weight="400" textLength="314.8" lengthAdjust="spacing" fill="#6e6e73">Years of self-taught software work, made formal.</text>
         
       </g>
-      <text x="68.6" y="515" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#86868b">2024</text><text x="68.6" y="515" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:3.27s">2024</text>
+      <text x="68.6" y="515" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#86868b">2024</text><g style="animation:date5 12s linear 11.80s infinite"><text x="68.6" y="515" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:3.27s">2024</text></g>
       <circle cx="140" cy="509" r="13" fill="#ffffff" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
       <g transform="translate(133.5 502.5) scale(.54)" fill="none" stroke="#86868b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></g>
+      <g style="transform-origin:140px 509px;animation:dot5 12s linear 11.80s infinite">
       <g class="lit" style="animation-delay:3.27s;transform-origin:140px 509px">
         <circle cx="140" cy="509" r="19" fill="#a58de3" fill-opacity=".16"/>
         <circle cx="140" cy="509" r="13" fill="url(#dotGrad)"/>
         <g transform="translate(133.5 502.5) scale(.54)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.92a1 1 0 0 0-.02-1.84L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.83l8.57 3.91a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></g>
+      </g>
       </g>
       <g class="rise" style="animation-delay:3.02s">
         <rect x="168" y="480" width="632" height="58" rx="18" fill="#fff" fill-opacity=".85" stroke="#fff" filter="url(#card)"/>
@@ -121,13 +148,15 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
         <text x="275.1" y="505" font-size="16" font-weight="700" textLength="173.2" lengthAdjust="spacing" fill="#1d1d1f">M.B.A. IT Management</text><text x="454.3" y="505" font-size="14" font-weight="600" textLength="209.1" lengthAdjust="spacing" fill="#6e6e73">· Western Governors University</text><text x="184" y="525" font-size="13.5" font-weight="400" textLength="404.3" lengthAdjust="spacing" fill="#6e6e73">The business side, added to the engineering side. Next: a Ph.D.</text>
         
       </g>
-      <text x="68.6" y="583" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#86868b">2024</text><text x="68.6" y="583" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:3.80s">2024</text>
+      <text x="68.6" y="583" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#86868b">2024</text><g style="animation:date6 12s linear 11.80s infinite"><text x="68.6" y="583" font-size="17" font-weight="700" textLength="43.4" lengthAdjust="spacing" fill="#1d1d1f" class="fade" style="animation-delay:3.80s">2024</text></g>
       <circle cx="140" cy="577" r="13" fill="#ffffff" stroke="#000" stroke-opacity=".16" stroke-width="2"/>
       <g transform="translate(133.5 570.5) scale(.54)" fill="none" stroke="#86868b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g>
+      <g style="transform-origin:140px 577px;animation:dot6 12s linear 11.80s infinite">
       <g class="lit" style="animation-delay:3.80s;transform-origin:140px 577px">
         <circle cx="140" cy="577" r="19" fill="#a58de3" fill-opacity=".16"/>
         <circle cx="140" cy="577" r="13" fill="url(#dotGrad)"/>
         <g transform="translate(133.5 570.5) scale(.54)" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></g>
+      </g>
       </g>
       <g class="rise" style="animation-delay:3.55s">
         <rect x="168" y="548" width="632" height="58" rx="18" fill="#fff" fill-opacity=".85" stroke="#fff" filter="url(#card)"/>
