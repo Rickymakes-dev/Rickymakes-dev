@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151" height="54" viewBox="0 0 151 54" role="img" aria-label="Email me">
+<style>text{font-family:'Inter','SF Pro Text',-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif;letter-spacing:-.01em}</style>
+<defs>
+<clipPath id="pill"><rect x="4" y="2" width="143" height="44" rx="22"/></clipPath>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.1"/></filter>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g transform="translate(4 2)">
+<rect width="143" height="44" rx="22" fill="#fff" stroke="#000" stroke-opacity=".1" filter="url(#sh)"/>
+<g transform="translate(0 -2)"><text x="50" y="29.6" font-size="16" font-weight="600" textLength="68.4" lengthAdjust="spacing" fill="#1d1d1f">Email me</text><g transform="translate(24 13.5) scale(0.7083333333333334)" fill="none" stroke="#1d1d1f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></g></g>
+</g>
+
+</svg>
