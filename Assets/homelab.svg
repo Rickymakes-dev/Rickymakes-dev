@@ -13,7 +13,7 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
 @keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 .off{opacity:0}.on{opacity:1}
-.drop{animation:drop .9s cubic-bezier(.23,1,.32,1) both}
+.drop{animation:drop 0.9s cubic-bezier(.23,1,.32,1) both}
 @keyframes drop{from{opacity:0;transform:translateY(-46px)}}
 .led{animation:led 2.4s ease-in-out infinite}
 @keyframes led{50%{opacity:.3}}
@@ -25,22 +25,32 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
 @keyframes lit1{0%,16.67%{opacity:0}19.17%,97.50%{opacity:1}100%{opacity:0}}
 .on1{animation:on1 18s linear 0.6s infinite both}
 .lit1{animation:lit1 18s linear 0.6s infinite both}
+@keyframes stack1{0%,16.67%{opacity:0;transform:translateY(-46px);animation-timing-function:cubic-bezier(.23,1,.32,1)}21.67%,97.50%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+.stack1{animation:stack1 18s linear 0.6s infinite both}
 @keyframes on2{0%,33.33%{opacity:0}35.83%,47.50%{opacity:1}50.00%,100%{opacity:0}}
 @keyframes lit2{0%,33.33%{opacity:0}35.83%,97.50%{opacity:1}100%{opacity:0}}
 .on2{animation:on2 18s linear 0.6s infinite both}
 .lit2{animation:lit2 18s linear 0.6s infinite both}
+@keyframes stack2{0%,33.33%{opacity:0;transform:translateY(-46px);animation-timing-function:cubic-bezier(.23,1,.32,1)}38.33%,97.50%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+.stack2{animation:stack2 18s linear 0.6s infinite both}
 @keyframes on3{0%,50.00%{opacity:0}52.50%,64.17%{opacity:1}66.67%,100%{opacity:0}}
 @keyframes lit3{0%,50.00%{opacity:0}52.50%,97.50%{opacity:1}100%{opacity:0}}
 .on3{animation:on3 18s linear 0.6s infinite both}
 .lit3{animation:lit3 18s linear 0.6s infinite both}
+@keyframes stack3{0%,50.00%{opacity:0;transform:translateY(-46px);animation-timing-function:cubic-bezier(.23,1,.32,1)}55.00%,97.50%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+.stack3{animation:stack3 18s linear 0.6s infinite both}
 @keyframes on4{0%,66.67%{opacity:0}69.17%,80.83%{opacity:1}83.33%,100%{opacity:0}}
 @keyframes lit4{0%,66.67%{opacity:0}69.17%,97.50%{opacity:1}100%{opacity:0}}
 .on4{animation:on4 18s linear 0.6s infinite both}
 .lit4{animation:lit4 18s linear 0.6s infinite both}
+@keyframes stack4{0%,66.67%{opacity:0;transform:translateY(-46px);animation-timing-function:cubic-bezier(.23,1,.32,1)}71.67%,97.50%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+.stack4{animation:stack4 18s linear 0.6s infinite both}
 @keyframes on5{0%,83.33%{opacity:0}85.83%,97.50%{opacity:1}100.00%,100%{opacity:0}}
 @keyframes lit5{0%,83.33%{opacity:0}85.83%,97.50%{opacity:1}100%{opacity:0}}
 .on5{animation:on5 18s linear 0.6s infinite both}
-.lit5{animation:lit5 18s linear 0.6s infinite both}</style>
+.lit5{animation:lit5 18s linear 0.6s infinite both}
+@keyframes stack5{0%,83.33%{opacity:0;transform:translateY(-46px);animation-timing-function:cubic-bezier(.23,1,.32,1)}88.33%,97.50%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+.stack5{animation:stack5 18s linear 0.6s infinite both}</style>
 <defs><clipPath id="card"><rect width="840" height="430" rx="28"/></clipPath>
     <linearGradient id="titleGrad" gradientUnits="userSpaceOnUse" x1="169.5" y1="0" x2="303.3" y2="0"><stop offset="0%" stop-color="#eca658"/><stop offset="15%" stop-color="#f391a6"/><stop offset="25%" stop-color="#e188c3"/><stop offset="35%" stop-color="#a58de3"/><stop offset="50%" stop-color="#56abec"/><stop offset="65%" stop-color="#737eb7"/><stop offset="75%" stop-color="#c8638c"/><stop offset="85%" stop-color="#dd5d57"/><stop offset="95%" stop-color="#df6c51"/></linearGradient>
     <radialGradient id="blueGlow"><stop offset="0" stop-color="#56abec" stop-opacity=".14"/><stop offset="1" stop-color="#56abec" stop-opacity="0"/></radialGradient>
@@ -57,7 +67,7 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
   </g>
   <g class="fade" style="animation-delay:0.40s"><g class="off on0"><text x="44" y="214" font-size="12" font-weight="500" textLength="178.3" lengthAdjust="spacing" fill="#737eb7" class="mono">LAYER 01 / 06 · HARDWARE</text><text x="44" y="252" font-size="30" font-weight="700" textLength="146.8" lengthAdjust="spacing" fill="#f5f5f7">Bare metal</text><text x="44" y="280" font-size="15" font-weight="400" textLength="307.8" lengthAdjust="spacing" fill="#a1a1a6">The physical server: compute, memory and</text><text x="44" y="301.8" font-size="15" font-weight="400" textLength="41.2" lengthAdjust="spacing" fill="#a1a1a6">disks.</text><rect x="44" y="318" width="62.6" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="56" y="335.2" font-size="12" font-weight="600" textLength="38.6" lengthAdjust="spacing" fill="#a1a1a6">Server</text><rect x="114.6" y="318" width="69.6" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="126.6" y="335.2" font-size="12" font-weight="600" textLength="45.6" lengthAdjust="spacing" fill="#a1a1a6">Storage</text></g><g class="off on1"><text x="44" y="214" font-size="12" font-weight="500" textLength="163.4" lengthAdjust="spacing" fill="#56abec" class="mono">LAYER 02 / 06 · UNRAID</text><text x="44" y="252" font-size="30" font-weight="700" textLength="248.7" lengthAdjust="spacing" fill="#f5f5f7">Host OS &amp; storage</text><text x="44" y="280" font-size="15" font-weight="400" textLength="311.7" lengthAdjust="spacing" fill="#a1a1a6">Manages the disk array and hosts every VM</text><text x="44" y="301.8" font-size="15" font-weight="400" textLength="101.7" lengthAdjust="spacing" fill="#a1a1a6">and container.</text><rect x="44" y="318" width="62.5" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="56" y="335.2" font-size="12" font-weight="600" textLength="38.5" lengthAdjust="spacing" fill="#a1a1a6">Unraid</text><rect x="114.5" y="318" width="82.6" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="126.5" y="335.2" font-size="12" font-weight="600" textLength="58.6" lengthAdjust="spacing" fill="#a1a1a6">Disk array</text></g><g class="off on2"><text x="44" y="214" font-size="12" font-weight="500" textLength="223" lengthAdjust="spacing" fill="#a58de3" class="mono">LAYER 03 / 06 · VIRTUALIZATION</text><text x="44" y="252" font-size="30" font-weight="700" textLength="231.9" lengthAdjust="spacing" fill="#f5f5f7">Virtual machines</text><text x="44" y="280" font-size="15" font-weight="400" textLength="309.6" lengthAdjust="spacing" fill="#a1a1a6">Windows and Ubuntu VMs for development</text><text x="44" y="301.8" font-size="15" font-weight="400" textLength="83.2" lengthAdjust="spacing" fill="#a1a1a6">and testing.</text><rect x="44" y="318" width="72.6" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="56" y="335.2" font-size="12" font-weight="600" textLength="48.6" lengthAdjust="spacing" fill="#a1a1a6">VMware</text><rect x="124.6" y="318" width="78.2" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="136.6" y="335.2" font-size="12" font-weight="600" textLength="54.2" lengthAdjust="spacing" fill="#a1a1a6">Windows</text><rect x="210.8" y="318" width="66.6" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="222.8" y="335.2" font-size="12" font-weight="600" textLength="42.6" lengthAdjust="spacing" fill="#a1a1a6">Ubuntu</text></g><g class="off on3"><text x="44" y="214" font-size="12" font-weight="500" textLength="193.2" lengthAdjust="spacing" fill="#e188c3" class="mono">LAYER 04 / 06 · CONTAINERS</text><text x="44" y="252" font-size="30" font-weight="700" textLength="222.9" lengthAdjust="spacing" fill="#f5f5f7">Docker services</text><text x="44" y="280" font-size="15" font-weight="400" textLength="313.8" lengthAdjust="spacing" fill="#a1a1a6">Self-hosted services: reproducible, isolated,</text><text x="44" y="301.8" font-size="15" font-weight="400" textLength="120.7" lengthAdjust="spacing" fill="#a1a1a6">easy to roll back.</text><rect x="44" y="318" width="65.7" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="56" y="335.2" font-size="12" font-weight="600" textLength="41.7" lengthAdjust="spacing" fill="#a1a1a6">Docker</text></g><g class="off on4"><text x="44" y="214" font-size="12" font-weight="500" textLength="193.2" lengthAdjust="spacing" fill="#f391a6" class="mono">LAYER 05 / 06 · MONITORING</text><text x="44" y="252" font-size="30" font-weight="700" textLength="95.4" lengthAdjust="spacing" fill="#f5f5f7">Zabbix</text><text x="44" y="280" font-size="15" font-weight="400" textLength="297.2" lengthAdjust="spacing" fill="#a1a1a6">Problems show up on a dashboard before</text><text x="44" y="301.8" font-size="15" font-weight="400" textLength="181.7" lengthAdjust="spacing" fill="#a1a1a6">they show up as outages.</text><rect x="44" y="318" width="63.7" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="56" y="335.2" font-size="12" font-weight="600" textLength="39.7" lengthAdjust="spacing" fill="#a1a1a6">Zabbix</text></g><g class="on on5"><text x="44" y="214" font-size="12" font-weight="500" textLength="215.5" lengthAdjust="spacing" fill="#eca658" class="mono">LAYER 06 / 06 · CLOUD &amp; CI/CD</text><text x="44" y="252" font-size="30" font-weight="700" textLength="85.3" lengthAdjust="spacing" fill="#f5f5f7">Ship it</text><text x="44" y="280" font-size="15" font-weight="400" textLength="300.7" lengthAdjust="spacing" fill="#a1a1a6">Code moves through CI/CD; Google Cloud</text><text x="44" y="301.8" font-size="15" font-weight="400" textLength="110.8" lengthAdjust="spacing" fill="#a1a1a6">covers the rest.</text><rect x="44" y="318" width="64.1" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="56" y="335.2" font-size="12" font-weight="600" textLength="40.1" lengthAdjust="spacing" fill="#a1a1a6">GitHub</text><rect x="116.1" y="318" width="58.2" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="128.1" y="335.2" font-size="12" font-weight="600" textLength="34.2" lengthAdjust="spacing" fill="#a1a1a6">CI/CD</text><rect x="182.4" y="318" width="49.6" height="26" rx="13" fill="none" stroke="#fff" stroke-opacity=".2"/><text x="194.4" y="335.2" font-size="12" font-weight="600" textLength="25.6" lengthAdjust="spacing" fill="#a1a1a6">GCP</text></g><rect x="44" y="370" width="28" height="4" rx="2" fill="#fff" fill-opacity=".14"/><rect class="on lit0" x="44" y="370" width="28" height="4" rx="2" fill="#737eb7"/><rect x="78" y="370" width="28" height="4" rx="2" fill="#fff" fill-opacity=".14"/><rect class="on lit1" x="78" y="370" width="28" height="4" rx="2" fill="#56abec"/><rect x="112" y="370" width="28" height="4" rx="2" fill="#fff" fill-opacity=".14"/><rect class="on lit2" x="112" y="370" width="28" height="4" rx="2" fill="#a58de3"/><rect x="146" y="370" width="28" height="4" rx="2" fill="#fff" fill-opacity=".14"/><rect class="on lit3" x="146" y="370" width="28" height="4" rx="2" fill="#e188c3"/><rect x="180" y="370" width="28" height="4" rx="2" fill="#fff" fill-opacity=".14"/><rect class="on lit4" x="180" y="370" width="28" height="4" rx="2" fill="#f391a6"/><rect x="214" y="370" width="28" height="4" rx="2" fill="#fff" fill-opacity=".14"/><rect class="on lit5" x="214" y="370" width="28" height="4" rx="2" fill="#eca658"/></g>
   
-      <g class="drop" style="animation-delay:0.30s">
+      <g class="drop" style="animation-delay:0.60s">
         <g class="off on0" filter="url(#glow)"><rect transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 290)" x="-84" y="-84" width="168" height="168" rx="13.44" fill="#737eb7" opacity=".55"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 298.5)"><rect x="-84" y="-84" width="168" height="168" rx="13.44" fill="#2e3249" opacity=".9"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 290)">
@@ -67,7 +77,7 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
           <text x="-70.2" y="71.2" font-size="13" font-weight="700" textLength="60.6" lengthAdjust="spacing" fill="#fff">Hardware</text><circle class="led" cx="50.2" cy="68.2" r="2.6" fill="#737eb7" style="animation-delay:0.0s"/><circle class="led" cx="59.2" cy="68.2" r="2.6" fill="#737eb7" style="animation-delay:0.6s"/><circle class="led" cx="68.2" cy="68.2" r="2.6" fill="#737eb7" style="animation-delay:1.2s"/>
         </g>
       </g>
-      <g class="drop" style="animation-delay:0.52s">
+      <g class="stack1">
         <g class="off on1" filter="url(#glow)"><rect transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 261.5)" x="-84" y="-84" width="168" height="168" rx="13.44" fill="#56abec" opacity=".55"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 270.1)"><rect x="-84" y="-84" width="168" height="168" rx="13.44" fill="#22445e" opacity=".9"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 261.5)">
@@ -77,7 +87,7 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
           <text x="-70.2" y="71.2" font-size="13" font-weight="700" textLength="40.9" lengthAdjust="spacing" fill="#fff">Unraid</text><circle class="led" cx="50.2" cy="68.2" r="2.6" fill="#56abec" style="animation-delay:0.3s"/><circle class="led" cx="59.2" cy="68.2" r="2.6" fill="#56abec" style="animation-delay:0.9s"/><circle class="led" cx="68.2" cy="68.2" r="2.6" fill="#56abec" style="animation-delay:1.5s"/>
         </g>
       </g>
-      <g class="drop" style="animation-delay:0.74s">
+      <g class="stack2">
         <g class="off on2" filter="url(#glow)"><rect transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 233)" x="-84" y="-84" width="168" height="168" rx="13.44" fill="#a58de3" opacity=".55"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 241.6)"><rect x="-84" y="-84" width="168" height="168" rx="13.44" fill="#42385b" opacity=".9"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 233)">
@@ -87,7 +97,7 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
           <text x="-70.2" y="71.2" font-size="13" font-weight="700" textLength="81.9" lengthAdjust="spacing" fill="#fff">Virtualization</text><circle class="led" cx="50.2" cy="68.2" r="2.6" fill="#a58de3" style="animation-delay:0.6s"/><circle class="led" cx="59.2" cy="68.2" r="2.6" fill="#a58de3" style="animation-delay:1.2s"/><circle class="led" cx="68.2" cy="68.2" r="2.6" fill="#a58de3" style="animation-delay:1.8s"/>
         </g>
       </g>
-      <g class="drop" style="animation-delay:0.96s">
+      <g class="stack3">
         <g class="off on3" filter="url(#glow)"><rect transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 204.5)" x="-84" y="-84" width="168" height="168" rx="13.44" fill="#e188c3" opacity=".55"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 213.1)"><rect x="-84" y="-84" width="168" height="168" rx="13.44" fill="#5a364e" opacity=".9"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 204.5)">
@@ -97,7 +107,7 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
           <text x="-70.2" y="71.2" font-size="13" font-weight="700" textLength="67.6" lengthAdjust="spacing" fill="#fff">Containers</text><circle class="led" cx="50.2" cy="68.2" r="2.6" fill="#e188c3" style="animation-delay:0.9s"/><circle class="led" cx="59.2" cy="68.2" r="2.6" fill="#e188c3" style="animation-delay:1.5s"/><circle class="led" cx="68.2" cy="68.2" r="2.6" fill="#e188c3" style="animation-delay:2.1s"/>
         </g>
       </g>
-      <g class="drop" style="animation-delay:1.18s">
+      <g class="stack4">
         <g class="off on4" filter="url(#glow)"><rect transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 176)" x="-84" y="-84" width="168" height="168" rx="13.44" fill="#f391a6" opacity=".55"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 184.6)"><rect x="-84" y="-84" width="168" height="168" rx="13.44" fill="#613a42" opacity=".9"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 176)">
@@ -107,7 +117,7 @@ text{font-family:'Inter','SF Pro Display',-apple-system,BlinkMacSystemFont,'Sego
           <text x="-70.2" y="71.2" font-size="13" font-weight="700" textLength="67.2" lengthAdjust="spacing" fill="#fff">Monitoring</text><circle class="led" cx="50.2" cy="68.2" r="2.6" fill="#f391a6" style="animation-delay:1.2s"/><circle class="led" cx="59.2" cy="68.2" r="2.6" fill="#f391a6" style="animation-delay:1.8s"/><circle class="led" cx="68.2" cy="68.2" r="2.6" fill="#f391a6" style="animation-delay:2.4s"/>
         </g>
       </g>
-      <g class="drop" style="animation-delay:1.40s">
+      <g class="stack5">
         <g class="on on5" filter="url(#glow)"><rect transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 147.5)" x="-84" y="-84" width="168" height="168" rx="13.44" fill="#eca658" opacity=".55"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 156.1)"><rect x="-84" y="-84" width="168" height="168" rx="13.44" fill="#5e4223" opacity=".9"/></g>
         <g transform="matrix(0.7431 -0.3546 0.6691 0.3938 608 147.5)">
